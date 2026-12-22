@@ -63,9 +63,15 @@ docking-runner demo --output-dir results/demo
 > so you can see the workflow offline. Demo scores are not docking
 > results and must never be reported as science.
 
-![Demo terminal output with simulated scores](docs/assets/demo-terminal.svg)
+![Terminal output of the offline demo with a fake engine and simulated scores, labelled as workflow proof only.](docs/assets/demo-terminal.svg)
 
-![Demo ranked results table](docs/assets/demo-outputs.svg)
+*Actual demo output. The fake engine invents scores from ligand names —
+this proves the workflow runs, nothing more.*
+
+![Ranked demo results table with simulated affinities: demo_ligand_c −8.1, demo_ligand_b −5.9, demo_ligand_a −5.4 kcal/mol.](docs/assets/demo-outputs.svg)
+
+*The demo `results.csv` as a table. Simulated scores — never report
+these as docking results.*
 
 ## Example 1 — single ligand (one ligand, one protein)
 

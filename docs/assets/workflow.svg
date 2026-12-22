@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300" font-family="sans-serif">
+<rect width="980" height="300" fill="#ffffff"/>
+<text x="490" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a2e">vina-gnina-docking-pipeline workflow</text>
+<rect x="20" y="60" width="270" height="170" rx="10" fill="#eaf1fd" stroke="#2e6fdb"/>
+<text x="155.0" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">Prepared inputs</text>
+<text x="155.0" y="108" text-anchor="middle" font-size="12.5" fill="#333">receptor PDBQT (protein)</text>
+<text x="155.0" y="127" text-anchor="middle" font-size="12.5" fill="#333">ONE ligand PDBQT  — or —</text>
+<text x="155.0" y="146" text-anchor="middle" font-size="12.5" fill="#333">ligand folder / prep manifest</text>
+<text x="155.0" y="165" text-anchor="middle" font-size="12.5" fill="#333">docking box centre + size</text>
+<rect x="355" y="60" width="270" height="170" rx="10" fill="#e8f7ee" stroke="#2e6fdb"/>
+<text x="490.0" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">Dock (Vina or GNINA)</text>
+<text x="490.0" y="108" text-anchor="middle" font-size="12.5" fill="#333">single-ligand or batch</text>
+<text x="490.0" y="127" text-anchor="middle" font-size="12.5" fill="#333">per-ligand folders + logs</text>
+<text x="490.0" y="146" text-anchor="middle" font-size="12.5" fill="#333">resume: skip completed</text>
+<text x="490.0" y="165" text-anchor="middle" font-size="12.5" fill="#333">failures isolated, not fatal</text>
+<rect x="690" y="60" width="270" height="170" rx="10" fill="#fdf3e7" stroke="#2e6fdb"/>
+<text x="825.0" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">Ranked results + analysis</text>
+<text x="825.0" y="108" text-anchor="middle" font-size="12.5" fill="#333">results.csv ranked best-first</text>
+<text x="825.0" y="127" text-anchor="middle" font-size="12.5" fill="#333">best pose per ligand</text>
+<text x="825.0" y="146" text-anchor="middle" font-size="12.5" fill="#333">pose clusters, contacts, LE</text>
+<text x="825.0" y="165" text-anchor="middle" font-size="12.5" fill="#333">summary.md + score plot</text>
+<text x="322" y="152" text-anchor="middle" font-size="26" fill="#2e6fdb">&#8594;</text>
+<text x="657" y="152" text-anchor="middle" font-size="26" fill="#2e6fdb">&#8594;</text>
+<text x="490" y="268" text-anchor="middle" font-size="13" fill="#b00020">A docking score is not proof of binding — always inspect poses in a molecular viewer.</text>
+</svg>

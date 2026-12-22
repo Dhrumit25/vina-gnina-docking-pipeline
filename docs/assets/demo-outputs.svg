@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" font-family="sans-serif">
+<rect width="860" height="280" fill="#ffffff"/>
+<text x="430" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a2e">Demo results.csv (simulated scores — workflow proof only)</text>
+<text x="40" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">rank</text>
+<text x="110" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">ligand</text>
+<text x="320" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">affinity</text>
+<text x="440" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">heavy atoms</text>
+<text x="560" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">ligand eff.</text>
+<text x="680" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">poses</text>
+<text x="740" y="72" font-size="13" font-weight="bold" fill="#2e6fdb">contact residues</text>
+<rect x="24" y="84" width="812" height="38" fill="#eaf1fd"/>
+<text x="40" y="108" font-size="14" fill="#1a1a2e">1</text>
+<text x="110" y="108" font-size="14" fill="#1a1a2e">demo_ligand_c</text>
+<text x="320" y="108" font-size="14" fill="#1a1a2e">-8.1</text>
+<text x="440" y="108" font-size="14" fill="#1a1a2e">9</text>
+<text x="560" y="108" font-size="14" fill="#1a1a2e">0.90</text>
+<text x="680" y="108" font-size="14" fill="#1a1a2e">3</text>
+<text x="740" y="108" font-size="14" fill="#1a1a2e">6</text>
+<text x="40" y="150" font-size="14" fill="#1a1a2e">2</text>
+<text x="110" y="150" font-size="14" fill="#1a1a2e">demo_ligand_b</text>
+<text x="320" y="150" font-size="14" fill="#1a1a2e">-5.9</text>
+<text x="440" y="150" font-size="14" fill="#1a1a2e">16</text>
+<text x="560" y="150" font-size="14" fill="#1a1a2e">0.37</text>
+<text x="680" y="150" font-size="14" fill="#1a1a2e">3</text>
+<text x="740" y="150" font-size="14" fill="#1a1a2e">6</text>
+<rect x="24" y="168" width="812" height="38" fill="#eaf1fd"/>
+<text x="40" y="192" font-size="14" fill="#1a1a2e">3</text>
+<text x="110" y="192" font-size="14" fill="#1a1a2e">demo_ligand_a</text>
+<text x="320" y="192" font-size="14" fill="#1a1a2e">-5.4</text>
+<text x="440" y="192" font-size="14" fill="#1a1a2e">12</text>
+<text x="560" y="192" font-size="14" fill="#1a1a2e">0.45</text>
+<text x="680" y="192" font-size="14" fill="#1a1a2e">3</text>
+<text x="740" y="192" font-size="14" fill="#1a1a2e">6</text>
+<text x="430" y="256" text-anchor="middle" font-size="12.5" fill="#666">Real runs produce the same table from real Vina/GNINA scores, plus best_pose.pdbqt per ligand.</text>
+</svg>

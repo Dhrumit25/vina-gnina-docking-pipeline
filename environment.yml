@@ -1,0 +1,10 @@
+name: docking-runner
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - pip
+  # Optional: AutoDock Vina is available on conda-forge as `vina`.
+  # GNINA is usually installed from its own release builds (Linux/GPU).
+  # - vina

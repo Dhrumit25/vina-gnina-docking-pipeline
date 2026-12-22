@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "vina-gnina-docking-pipeline"
+version: 0.1.0
+date-released: 2026-12-22
+license: MIT
+abstract: "Run AutoDock Vina (default) and GNINA docking from prepared PDBQT files: single-ligand or batch docking for both engines, GNINA CNN scoring/rescoring, resume failed jobs, collect scores, rank ligands and summarise post-docking interactions."
+authors:
+  - family-names: Parmar
+    given-names: Dhrumitsinh
+repository-code: "https://github.com/Dhrumit25/vina-gnina-docking-pipeline"

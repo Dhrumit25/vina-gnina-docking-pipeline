@@ -1,0 +1,5 @@
+# No third-party runtime dependencies: the runner uses only the Python
+# standard library. AutoDock Vina and/or GNINA are installed separately.
+# Development only:
+# pytest>=8
+# ruff>=0.6

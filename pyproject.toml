@@ -10,6 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Dhrumitsinh Parmar" }]
+keywords = ["molecular-docking", "autodock-vina", "gnina", "batch-docking", "virtual-screening", "pdbqt", "post-docking-analysis", "cnn-scoring", "bioinformatics", "drug-discovery"]
 dependencies = []
 
 [project.optional-dependencies]

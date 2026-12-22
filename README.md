@@ -1,6 +1,8 @@
 # vina-gnina-docking-pipeline
 
-**Run AutoDock Vina (default) and GNINA docking from prepared PDBQT files: single-ligand or batch docking for both engines, GNINA CNN scoring/rescoring, resume failed jobs, collect scores, rank ligands and summarise post-docking interactions.**
+**AutoDock Vina batch docking and GNINA CNN docking for single-ligand docking or virtual screening with PDBQT files**
+
+Run AutoDock Vina (default) and GNINA docking from prepared PDBQT files: single-ligand docking, batch docking for virtual screening, GNINA CNN scoring/rescoring, resume failed jobs, rank docking scores and summarise post-docking analysis.
 
 ![Workflow: prepared PDBQT inputs, Vina/GNINA docking single or batch, ranked results with post-docking analysis](docs/assets/workflow.svg)
 
@@ -11,6 +13,19 @@ engine for you, keeps every log, and turns scattered output files into one
 ranked table you can actually read.
 
 The installed command is simply `docking-runner`. **Version 0.1.0** — see [CHANGELOG.md](CHANGELOG.md).
+
+## Who is this for? Common use cases
+
+- Students who want one simple command for **single-ligand docking** with AutoDock Vina or GNINA.
+- Researchers running **AutoDock Vina batch docking** or GNINA virtual screening over many prepared PDBQT ligands.
+- Projects that need to resume failed docking jobs instead of restarting a whole screen.
+- Anyone who wants ranked docking scores, best poses and basic post-docking analysis in one results table.
+
+Need prepared PDBQT files first? Use the companion
+[protein-ligand-prep-pipeline](https://github.com/Dhrumit25/protein-ligand-prep-pipeline).
+For a complete project example using host scRNA-seq and pathogen docking, see
+[tb-scrna-docking-pipeline](https://github.com/Dhrumit25/tb-scrna-docking-pipeline).
+
 
 ## What it does
 
@@ -160,6 +175,29 @@ you use them.
   and box placement can change the ranking completely. Preparation
   decisions are recorded by protein-ligand-prep-pipeline — check them.
 - Set `--seed` and report exhaustiveness when you publish methods.
+
+## FAQ
+
+### How do I dock many ligands with AutoDock Vina?
+
+Put prepared ligand PDBQT files in one folder and run `docking-runner run --engine vina --receptor protein.pdbqt --ligand-dir ligands/ --center X Y Z --size 22 22 22`. Results are ranked in `results.csv`, and rerunning resumes completed jobs.
+
+### How do I dock one ligand?
+
+Use `--ligand ligand.pdbqt` instead of `--ligand-dir`. Single-ligand and batch modes work with both Vina and GNINA.
+
+### AutoDock Vina vs GNINA: which should I use?
+
+Start with Vina: it is lighter and easier to run on a laptop CPU. Use GNINA when you specifically want CNN scoring or CNN rescoring and your hardware/setup supports it. Neither score proves binding; inspect the best poses.
+
+### Does this repository prepare proteins and ligands?
+
+No. This repository runs docking and post-docking analysis from prepared PDBQT files. Use [protein-ligand-prep-pipeline](https://github.com/Dhrumit25/protein-ligand-prep-pipeline) to convert SMILES to PDBQT and prepare receptor PDBQT files first.
+
+### What post-docking analysis is included?
+
+Ranked docking scores, best-pose extraction, pose clustering, ligand efficiency, score-distribution plot and distance-based residue contacts. For full interaction typing such as hydrogen bonds and π-stacking, use PLIP or ProLIF on the best pose.
+
 
 ## Installing Vina / GNINA
 

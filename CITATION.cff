@@ -9,3 +9,14 @@ authors:
   - family-names: Parmar
     given-names: Dhrumitsinh
 repository-code: "https://github.com/Dhrumit25/vina-gnina-docking-pipeline"
+keywords:
+  - molecular-docking
+  - autodock-vina
+  - gnina
+  - batch-docking
+  - virtual-screening
+  - pdbqt
+  - post-docking-analysis
+  - cnn-scoring
+  - bioinformatics
+  - drug-discovery

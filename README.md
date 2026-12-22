@@ -2,6 +2,8 @@
 
 **AutoDock Vina batch docking and GNINA CNN docking for single-ligand docking or virtual screening with PDBQT files**
 
+[![CI](https://github.com/Dhrumit25/vina-gnina-docking-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Dhrumit25/vina-gnina-docking-pipeline/actions/workflows/ci.yml)
+
 Run AutoDock Vina (default) and GNINA docking from prepared PDBQT files: single-ligand docking, batch docking for virtual screening, GNINA CNN scoring/rescoring, resume failed jobs, rank docking scores and summarise post-docking analysis.
 
 ![Workflow: prepared PDBQT inputs, Vina/GNINA docking single or batch, ranked results with post-docking analysis](docs/assets/workflow.svg)
